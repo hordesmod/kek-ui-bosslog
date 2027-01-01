@@ -17,6 +17,12 @@ Fully automated and designed to preserve historical statistics while providing a
 
 <!-- LOGS_START -->
 ```text
+[2027-01-01 22:37:31 UTC] Sync finished.
+[2027-01-01 22:37:31 UTC] Saving 72 modified players...
+[2027-01-01 22:37:31 UTC] Update globals.
+[2027-01-01 22:37:09 UTC] ID: 68795..
+[2027-01-01 22:37:08 UTC] ID: 68790....
+[2027-01-01 22:37:07 UTC] Resuming from ID: 68788..
 [2027-01-01 16:32:38 UTC] Sync finished.
 [2027-01-01 16:32:38 UTC] Saving 63 modified players...
 [2027-01-01 16:32:38 UTC] Update globals.
@@ -26,12 +32,6 @@ Fully automated and designed to preserve historical statistics while providing a
 [2027-01-01 07:58:30 UTC] Sync finished.
 [2027-01-01 07:58:30 UTC] Saving 74 modified players...
 [2027-01-01 07:58:30 UTC] Update globals.
-[2027-01-01 07:58:01 UTC] ID: 68775..
-[2027-01-01 07:58:00 UTC] ID: 68770....
-[2027-01-01 07:57:59 UTC] Resuming from ID: 68768..
-[2027-01-01 00:08:38 UTC] Sync finished.
-[2027-01-01 00:08:38 UTC] Saving 78 modified players...
-[2027-01-01 00:08:38 UTC] Update globals.
 ```
 <!-- LOGS_END -->
 ---
